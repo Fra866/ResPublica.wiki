@@ -2,3 +2,4 @@
 * "Dio, patria, famiglia"
 * "Prima gli italiani"
 * "Avanti Savoia"
+* "Lavoro e libertà"
