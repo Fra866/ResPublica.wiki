@@ -16,7 +16,7 @@
 
 1. Ultramontanismo
 2. Democrazia
-3. ### Assolutismo
+3. Assolutismo
 
 ## Rinascimento
 
