@@ -18,12 +18,20 @@
 2. ### Democrazia
 3. ### Assolutismo
 
-## Età dei comuni
+## Rinascimento
+
+1. ### Proto-liberalismo
+
+## Medievali
 
 1. ### Guelfismo
 2. ### Ghibellinismo
 
-## Rinascimento
-## Medievali
-## Roma Imperiale
-## Roma Pre-Imperiale
+## Età Romana
+
+1. ### Repubblicanesimo
+2. ### Abolizionismo
+3. ### Pro-Plebe
+4. ### Popularismo
+5. ### Optimatismo
+6. ### Pro-Impero
