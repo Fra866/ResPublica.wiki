@@ -8,7 +8,7 @@
 * "**Senatus Libertas Tutatur**"  (_Il senato protegge la libertà_ ): Pro-Senato, Repubblicanesimo
 * "**Roma Victoria**"  (_Vittoria a Roma_): Funziona con tutti, ma non con gli schiavi 
 * "**Suum cuique**" (_A ognuno il suo_): Funziona con tutti                    
-* "**Panem et circenses**" (_Pane e divertimento_): Pro-Senato, Pro-Plebe                      
+* "**Panem et circenses**" (_Pane e divertimento_): Pro-Senato, Pro-Plebe
 * "**Quis custodiet ipsos custodes**?" (_Chi controllerà i guardiani_?) : Pro-Plebe, Repubblicanesimo
 * "**Dura lex, sed lex**" (_La legge è dura, ma è la legge_): Pro-Senato
 * "**Pro Patria**" (_Per la patria_): Repubblicanesimo 
