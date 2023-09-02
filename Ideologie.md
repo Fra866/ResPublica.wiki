@@ -29,9 +29,7 @@
 
 ## Età Romana
 
-1. Repubblicanesimo
-2. Abolizionismo
-3. Pro-Plebe
-4. Popularismo
-5. Optimatismo
-6. Cesarsimo
+1. Popularismo
+2. Optimatismo
+3. Cesarismo
+4. Militarismo
