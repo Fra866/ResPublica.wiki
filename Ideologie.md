@@ -33,3 +33,4 @@
 2. Optimatismo
 3. Cesarismo
 4. Militarismo
+5. Repubblicanesimo
