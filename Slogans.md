@@ -14,3 +14,4 @@
 * "**Pro Patria**" (_Per la patria_): Repubblicanesimo, Optimatismo
 * "**Potestas Populo, Vox in Senatu**" (_Potere al Popolo, voce al Senato_): Pro-Plebe, Repubblicanesimo
 * "**Pax per Leges**" (_Pace tramite le leggi_): Optimatismo, Repubblicanesimo
+* "**Mors senex, natus non**" (Il vecchio muore, il nuovo nasce): Cesarismo
